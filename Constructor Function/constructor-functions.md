@@ -507,7 +507,3 @@ What happens if a constructor function explicitly returns an object?
 Why is it better to put shared methods on `prototype` instead of defining the same method inside every constructor call?
 
 ---
-
-**End of this topic: Constructor Functions.**
-
-**Next topic: The `new` Keyword.**

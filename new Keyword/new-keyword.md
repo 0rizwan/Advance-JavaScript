@@ -590,7 +590,3 @@ console.log(
 ```
 
 ---
-
-**End of this topic: The `new` Keyword.**
-
-Next topic: JavaScript Prototype and Prototype Chain.

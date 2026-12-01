@@ -1112,5 +1112,3 @@ console.log(p1.constructor === Person);
 Why do we add shared methods to `Person.prototype` instead of defining them inside the constructor function?
 
 ---
-
-**End of this topic: JavaScript Prototype and Prototype Chain.**

@@ -403,7 +403,3 @@ What does `this` refer to inside `Person`?
 What is the difference between `call()`, `apply()` and `bind()`?
 
 ---
-
-**End of this topic: JavaScript `this` Keyword.**
-
-Next topic: Constructor Functions.
