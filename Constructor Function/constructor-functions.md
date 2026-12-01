@@ -10,7 +10,7 @@ Without a constructor function:
 
 ```javascript
 const user1 = {
-    name: "Rizwan",
+    name: "Peter",
     age: 25
 };
 
@@ -39,7 +39,7 @@ function Person(name, age) {
     this.age = age;
 }
 
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("Peter", 25);
 const person2 = new Person("John", 30);
 const person3 = new Person("David", 28);
 
@@ -51,7 +51,7 @@ console.log(person3);
 **Output:**
 
 ```text
-Person { name: 'Rizwan', age: 25 }
+Person { name: 'Peter', age: 25 }
 Person { name: 'John', age: 30 }
 Person { name: 'David', age: 28 }
 ```
@@ -79,7 +79,7 @@ Here:
 Next:
 
 ```javascript
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("Peter", 25);
 ```
 
 This creates a new object and initializes its properties.
@@ -88,7 +88,7 @@ Conceptually, the resulting object looks like:
 
 ```javascript
 const person1 = {
-    name: "Rizwan",
+    name: "Peter",
     age: 25
 };
 ```
@@ -151,13 +151,13 @@ function Person(name, age) {
     this.age = age;
 }
 
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("Peter", 25);
 ```
 
 When we call the constructor using `new`:
 
 ```javascript
-new Person("Rizwan", 25);
+new Person("Peter", 25);
 ```
 
 JavaScript creates a new object and makes `this` refer to that object while the constructor executes.
@@ -165,7 +165,7 @@ JavaScript creates a new object and makes `this` refer to that object while the 
 Visualize it:
 
 ```text
-          new Person("Rizwan", 25)
+          new Person("Peter", 25)
                      |
                      v
               New object created
@@ -174,12 +174,12 @@ Visualize it:
                 this = {}
                      |
                      v
-          this.name = "Rizwan"
+          this.name = "Peter"
           this.age = 25
                      |
                      v
           {
-             name: "Rizwan",
+             name: "Peter",
              age: 25
           }
                      |
@@ -190,7 +190,7 @@ Visualize it:
 Therefore:
 
 ```javascript
-console.log(person1.name); // Rizwan
+console.log(person1.name); // Peter
 console.log(person1.age);  // 25
 ```
 
@@ -213,7 +213,7 @@ function Person(name, age) {
     };
 }
 
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("Peter", 25);
 const person2 = new Person("John", 30);
 
 person1.introduce();
@@ -223,7 +223,7 @@ person2.introduce();
 **Output:**
 
 ```text
-My name is Rizwan and my age is 25
+My name is Peter and my age is 25
 My name is John and my age is 30
 ```
 
@@ -264,7 +264,7 @@ function Person(name) {
     this.name = name;
 }
 
-const person1 = Person("Rizwan");
+const person1 = Person("Peter");
 
 console.log(person1);
 ```
@@ -280,13 +280,13 @@ Why?
 Because we called:
 
 ```javascript
-Person("Rizwan");
+Person("Peter");
 ```
 
 Instead of:
 
 ```javascript
-new Person("Rizwan");
+new Person("Peter");
 ```
 
 Without `new`, JavaScript does not automatically create a new object.
@@ -321,10 +321,10 @@ The difference is how we use it.
 
 ```javascript
 // Normal function call
-Person("Rizwan");
+Person("Peter");
 
 // Constructor function call
-new Person("Rizwan");
+new Person("Peter");
 ```
 
 The second call uses `new`, which changes how JavaScript handles `this`, object creation, and the return value.
@@ -346,7 +346,7 @@ function Person(name) {
     };
 }
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Peter");
 
 console.log(person1.name);
 ```
@@ -370,7 +370,7 @@ function Person(name) {
     return "Hello";
 }
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Peter");
 
 console.log(person1.name);
 ```
@@ -378,7 +378,7 @@ console.log(person1.name);
 **Output:**
 
 ```text
-Rizwan
+Peter
 ```
 
 Why?
@@ -411,7 +411,7 @@ function Person(name, age) {
     this.age = age;
 }
 
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("Peter", 25);
 ```
 
 Equivalent class syntax:
@@ -424,7 +424,7 @@ class Person {
     }
 }
 
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("Peter", 25);
 ```
 
 Both approaches can create objects with the same properties.
@@ -456,7 +456,7 @@ function Person(name) {
     this.name = name;
 }
 
-const p1 = new Person("Rizwan");
+const p1 = new Person("Peter");
 const p2 = new Person("John");
 
 console.log(p1.name);
@@ -472,7 +472,7 @@ function Person(name) {
     this.name = name;
 }
 
-const p1 = Person("Rizwan");
+const p1 = Person("Peter");
 
 console.log(p1);
 ```
@@ -492,7 +492,7 @@ function Person(name) {
     };
 }
 
-const p1 = new Person("Rizwan");
+const p1 = new Person("Peter");
 const p2 = new Person("John");
 
 console.log(p1.greet === p2.greet);

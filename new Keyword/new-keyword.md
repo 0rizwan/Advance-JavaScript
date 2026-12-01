@@ -21,7 +21,7 @@ function Person(name, age) {
     this.age = age;
 }
 
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("Max", 25);
 
 console.log(person1.name);
 console.log(person1.age);
@@ -30,7 +30,7 @@ console.log(person1.age);
 **Output:**
 
 ```text
-Rizwan
+Max
 25
 ```
 
@@ -53,7 +53,7 @@ function Person(name, age) {
     this.age = age;
 }
 
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("Max", 25);
 ```
 
 Let's break this into four conceptual steps.
@@ -63,7 +63,7 @@ Let's break this into four conceptual steps.
 When we execute:
 
 ```javascript
-new Person("Rizwan", 25);
+new Person("Max", 25);
 ```
 
 JavaScript creates a new object.
@@ -132,7 +132,7 @@ this === newObject;
 Therefore:
 
 ```javascript
-this.name = "Rizwan";
+this.name = "Max";
 this.age = 25;
 ```
 
@@ -140,7 +140,7 @@ The object now looks like:
 
 ```javascript
 {
-    name: "Rizwan",
+    name: "Max",
     age: 25
 }
 ```
@@ -152,7 +152,7 @@ After the constructor finishes, JavaScript returns the newly created object auto
 So:
 
 ```javascript
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("Max", 25);
 ```
 
 Conceptually becomes:
@@ -165,7 +165,7 @@ Final object:
 
 ```javascript
 {
-    name: "Rizwan",
+    name: "Max",
     age: 25
 }
 ```
@@ -182,13 +182,13 @@ function Person(name, age) {
     this.age = age;
 }
 
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("Max", 25);
 ```
 
 Visualization:
 
 ```text
-       new Person("Rizwan", 25)
+       new Person("Max", 25)
                     |
                     v
         STEP 1: Create an object
@@ -209,7 +209,7 @@ Visualization:
             this = newObject
                     |
                     v
-       this.name = "Rizwan"
+       this.name = "Max"
        this.age = 25
                     |
                     v
@@ -219,7 +219,7 @@ Visualization:
               person1
                     |
                     v
-        { name: "Rizwan",
+        { name: "Max",
           age: 25 }
 ```
 
@@ -238,7 +238,7 @@ Person.prototype.greet = function () {
     console.log("Hello " + this.name);
 };
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Max");
 
 person1.greet();
 ```
@@ -246,7 +246,7 @@ person1.greet();
 **Output:**
 
 ```text
-Hello Rizwan
+Hello Max
 ```
 
 Why can `person1` access `greet()`?
@@ -290,7 +290,7 @@ function Person(name) {
     this.name = name;
 }
 
-const person1 = Person("Rizwan");
+const person1 = Person("Max");
 
 console.log(person1);
 ```
@@ -306,13 +306,13 @@ Why?
 Because we called:
 
 ```javascript
-Person("Rizwan");
+Person("Max");
 ```
 
 Instead of:
 
 ```javascript
-new Person("Rizwan");
+new Person("Max");
 ```
 
 Without `new`:
@@ -339,7 +339,7 @@ function Person(name) {
     };
 }
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Max");
 
 console.log(person1.name);
 ```
@@ -363,7 +363,7 @@ function Person(name) {
     return "Hello";
 }
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Max");
 
 console.log(person1.name);
 ```
@@ -371,7 +371,7 @@ console.log(person1.name);
 **Output:**
 
 ```text
-Rizwan
+Max
 ```
 
 Why?
@@ -415,7 +415,7 @@ const Person = (name) => {
     this.name = name;
 };
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Max");
 ```
 
 **Output:**
@@ -446,7 +446,7 @@ class Person {
     }
 }
 
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("Max", 25);
 
 console.log(person1.name);
 console.log(person1.age);
@@ -455,7 +455,7 @@ console.log(person1.age);
 **Output:**
 
 ```text
-Rizwan
+Max
 25
 ```
 
@@ -480,7 +480,7 @@ function Person(name) {
     this.name = name;
 }
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Max");
 
 console.log(person1 instanceof Person);
 ```
@@ -532,7 +532,7 @@ function Person(name) {
     this.name = name;
 }
 
-const p1 = new Person("Rizwan");
+const p1 = new Person("Max");
 
 console.log(p1.name);
 ```
@@ -562,7 +562,7 @@ function Person(name) {
     };
 }
 
-const p1 = new Person("Rizwan");
+const p1 = new Person("Max");
 
 console.log(p1.name);
 ```
@@ -582,7 +582,7 @@ function Person(name) {
     this.name = name;
 }
 
-const p1 = new Person("Rizwan");
+const p1 = new Person("Max");
 
 console.log(
     Object.getPrototypeOf(p1) === Person.prototype

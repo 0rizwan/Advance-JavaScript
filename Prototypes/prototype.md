@@ -12,7 +12,7 @@ Let's understand this with an example.
 
 ```javascript
 const person = {
-    name: "Rizwan"
+    name: "Jack"
 };
 
 console.log(person.name);
@@ -22,7 +22,7 @@ console.log(person.toString());
 **Output:**
 
 ```text
-Rizwan
+Jack
 [object Object]
 ```
 
@@ -31,7 +31,7 @@ Notice something interesting.
 We only created one property:
 
 ```javascript
-name: "Rizwan"
+name: "Jack"
 ```
 
 But we can also access:
@@ -61,7 +61,7 @@ Let's check:
 
 ```javascript
 const person = {
-    name: "Rizwan"
+    name: "Jack"
 };
 
 console.log(
@@ -102,7 +102,7 @@ Example:
 
 ```javascript
 const person = {
-    name: "Rizwan"
+    name: "Jack"
 };
 
 console.log(person.__proto__ === Object.prototype);
@@ -147,7 +147,7 @@ function Person(name) {
     this.name = name;
 }
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Jack");
 ```
 
 Now check these:
@@ -288,7 +288,7 @@ function Person(name) {
     };
 }
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Jack");
 const person2 = new Person("John");
 
 console.log(person1.greet === person2.greet);
@@ -317,7 +317,7 @@ Person.prototype.greet = function () {
     console.log("Hello " + this.name);
 };
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Jack");
 const person2 = new Person("John");
 
 person1.greet();
@@ -329,7 +329,7 @@ console.log(person1.greet === person2.greet);
 **Output:**
 
 ```text
-Hello Rizwan
+Hello Jack
 Hello John
 true
 ```
@@ -366,7 +366,7 @@ Let's understand this with an example.
 
 ```javascript
 const person = {
-    name: "Rizwan"
+    name: "Jack"
 };
 
 console.log(person.name);
@@ -377,7 +377,7 @@ console.log(person.unknownProperty);
 **Output:**
 
 ```text
-Rizwan
+Jack
 [object Object]
 undefined
 ```
@@ -394,7 +394,7 @@ JavaScript:
 
 1. Checks whether `person` has its own `name` property.
 2. Finds it.
-3. Returns `"Rizwan"`.
+3. Returns `"Jack"`.
 
 When we execute:
 
@@ -439,7 +439,7 @@ Person.prototype.greet = function () {
     console.log("Hello " + this.name);
 };
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Jack");
 ```
 
 The prototype chain looks like this:
@@ -504,7 +504,7 @@ function Person(name) {
 
 Person.prototype.country = "India";
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Jack");
 
 console.log(person1.name);
 console.log(person1.country);
@@ -513,7 +513,7 @@ console.log(person1.country);
 **Output:**
 
 ```text
-Rizwan
+Jack
 India
 ```
 
@@ -593,7 +593,7 @@ Default Name
 Now:
 
 ```javascript
-person1.name = "Rizwan";
+person1.name = "Jack";
 
 console.log(person1.name);
 console.log(person2.name);
@@ -602,7 +602,7 @@ console.log(person2.name);
 **Output:**
 
 ```text
-Rizwan
+Jack
 Default Name
 ```
 
@@ -611,7 +611,7 @@ Why?
 Because this statement:
 
 ```javascript
-person1.name = "Rizwan";
+person1.name = "Jack";
 ```
 
 Creates an own `name` property on `person1`.
@@ -634,13 +634,13 @@ person1                  person2
        name = "Default Name"
 
 
-After person1.name = "Rizwan":
+After person1.name = "Jack":
 
 person1                  person2
    |                        |
    | own name               |
    v                        |
- "Rizwan"                   |
+ "Jack"                   |
                             |
                             v
                     Person.prototype
@@ -678,7 +678,7 @@ function Person(name) {
 
 Person.prototype.country = "India";
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Jack");
 ```
 
 ### Object.keys()
@@ -747,7 +747,7 @@ const parent = {
 };
 
 const child = {
-    name: "Rizwan"
+    name: "Jack"
 };
 
 Object.setPrototypeOf(child, parent);
@@ -794,7 +794,7 @@ const personPrototype = {
 
 const person1 = Object.create(personPrototype);
 
-person1.name = "Rizwan";
+person1.name = "Jack";
 
 person1.greet();
 ```
@@ -802,7 +802,7 @@ person1.greet();
 **Output:**
 
 ```text
-Hello Rizwan
+Hello Jack
 ```
 
 Here:
@@ -842,7 +842,7 @@ class Person {
     }
 }
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Jack");
 const person2 = new Person("John");
 
 person1.greet();
@@ -854,7 +854,7 @@ console.log(person1.greet === person2.greet);
 **Output:**
 
 ```text
-Hello Rizwan
+Hello Jack
 Hello John
 true
 ```
@@ -909,7 +909,7 @@ Person.prototype.greet = function () {
     console.log("Hello " + this.name);
 };
 
-const person1 = new Person("Rizwan");
+const person1 = new Person("Jack");
 
 person1.greet();
 ```
@@ -917,7 +917,7 @@ person1.greet();
 **Output:**
 
 ```text
-Hello Rizwan
+Hello Jack
 ```
 
 Now understand each part:
@@ -943,7 +943,7 @@ Refers to the new object when the constructor is called using `new`.
 ### 3. `new`
 
 ```javascript
-const person1 = new Person("Rizwan");
+const person1 = new Person("Jack");
 ```
 
 Creates the object, connects its prototype, executes the constructor, and returns the object.
@@ -977,7 +977,7 @@ Adds a shared method that all instances can access.
                +------> Person.prototype
 
 person1 has its own:
-    name = "Rizwan"
+    name = "Jack"
 
 person1 inherits:
     greet()
@@ -1000,7 +1000,7 @@ Person.prototype.greet = function () {
     console.log("Hello " + this.name);
 };
 
-const p1 = new Person("Rizwan");
+const p1 = new Person("Jack");
 
 p1.greet();
 ```
@@ -1041,7 +1041,7 @@ Person.prototype.name = "Default";
 
 const p1 = new Person();
 
-p1.name = "Rizwan";
+p1.name = "Jack";
 
 console.log(p1.name);
 console.log(Person.prototype.name);

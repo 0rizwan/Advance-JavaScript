@@ -14,7 +14,7 @@ When a function is called using an object and dot notation, `this` refers to the
 
 ```javascript
 const person = {
-    name: "Rizwan",
+    name: "John",
 
     greet: function () {
         console.log(this.name);
@@ -27,7 +27,7 @@ person.greet();
 **Output:**
 
 ```text
-Rizwan
+John
 ```
 
 ### How does it work?
@@ -57,7 +57,7 @@ person
 this = person
   |
   v
-this.name = "Rizwan"
+this.name = "John"
 ```
 
 ## 3. `this` inside a standalone function
@@ -110,7 +110,7 @@ function Person(name, age) {
     this.age = age;
 }
 
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("John", 25);
 
 console.log(person1.name);
 console.log(person1.age);
@@ -119,7 +119,7 @@ console.log(person1.age);
 **Output:**
 
 ```text
-Rizwan
+John
 25
 ```
 
@@ -128,7 +128,7 @@ Rizwan
 When we execute:
 
 ```javascript
-const person1 = new Person("Rizwan", 25);
+const person1 = new Person("John", 25);
 ```
 
 JavaScript creates a new object and calls `Person` with `this` referring to that new object.
@@ -140,11 +140,11 @@ person1 = {}
 
 this = person1
 
-this.name = "Rizwan"
+this.name = "John"
 this.age = 25
 
 person1 = {
-    name: "Rizwan",
+    name: "John",
     age: 25
 }
 ```
@@ -163,7 +163,7 @@ Example:
 
 ```javascript
 const person = {
-    name: "Rizwan",
+    name: "John",
 
     greet: function () {
         const showName = () => {
@@ -180,7 +180,7 @@ person.greet();
 **Output:**
 
 ```text
-Rizwan
+John
 ```
 
 ### Why?
@@ -206,7 +206,7 @@ showName()  (Arrow function)
 Inherits this from greet()
       |
       v
-this.name = "Rizwan"
+this.name = "John"
 ```
 
 ### Important comparison
@@ -245,7 +245,7 @@ function greet() {
 }
 
 const person = {
-    name: "Rizwan"
+    name: "John"
 };
 
 greet.call(person);
@@ -254,7 +254,7 @@ greet.call(person);
 **Output:**
 
 ```text
-Hello Rizwan
+Hello John
 ```
 
 ### apply()
@@ -267,7 +267,7 @@ function introduce(city, country) {
 }
 
 const person = {
-    name: "Rizwan"
+    name: "John"
 };
 
 introduce.apply(person, ["Mumbai", "India"]);
@@ -276,7 +276,7 @@ introduce.apply(person, ["Mumbai", "India"]);
 **Output:**
 
 ```text
-Rizwan lives in Mumbai, India
+John lives in Mumbai, India
 ```
 
 ### bind()
@@ -291,7 +291,7 @@ function greet() {
 }
 
 const person = {
-    name: "Rizwan"
+    name: "John"
 };
 
 const boundGreet = greet.bind(person);
@@ -302,7 +302,7 @@ boundGreet();
 **Output:**
 
 ```text
-Hello Rizwan
+Hello John
 ```
 
 ### Difference between call(), apply() and bind()
@@ -342,7 +342,7 @@ Try answering these before looking up the explanations.
 
 ```javascript
 const user = {
-    name: "Rizwan",
+    name: "John",
 
     show: function () {
         console.log(this.name);
@@ -372,7 +372,7 @@ What will `this` refer to?
 
 ```javascript
 const user = {
-    name: "Rizwan",
+    name: "John",
 
     show: () => {
         console.log(this.name);
@@ -391,7 +391,7 @@ function Person(name) {
     this.name = name;
 }
 
-const p1 = new Person("Rizwan");
+const p1 = new Person("John");
 
 console.log(p1.name);
 ```
